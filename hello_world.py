@@ -16,8 +16,8 @@ logger = logging.getLogger(__name__)
 async def build_rag2f() -> RAG2F:
     """Create a RAG2F instance with the local hello world plugin."""
     root = os.path.dirname(os.path.abspath(__file__))
-    plugins_folder = os.path.join(root, "src", "")
-    logging.getLogger("rag2f.core.morpheus.morpheus").setLevel(logging.CRITICAL)
+    plugins_folder = os.path.join(root, "plugins")
+    os.makedirs(plugins_folder, exist_ok=True)
     rag2f = await RAG2F.create(
         plugins_folder=plugins_folder,
         config={"rag2f": {"embedder_default": "hello_world"}},
