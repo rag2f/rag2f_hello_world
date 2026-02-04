@@ -14,8 +14,8 @@ permissions:
 
 env:
   PYTHON_VERSION: "3.12"
-  PACKAGE_NAME: "rag2f-plugin-template"
-  IMPORT_NAME: "rag2f_plugin_template"
+  PACKAGE_NAME: "rag2f-hello-world"
+  IMPORT_NAME: "rag2f_hello_world"
   RUFF_TARGETS: "src tests"
 
 jobs:
